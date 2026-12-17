@@ -6,6 +6,14 @@ SRE with three decades of systematic stick-poking. These days pointed at
 autoregressive transformer mechanics — what these systems actually do,
 not what the marketing says.
 
+[![siglost.at: mirrors & archive](badges/siglost.svg)](https://siglost.at)
+[![mail: cepunkt@siglost.at](badges/mail.svg)](mailto:cepunkt@siglost.at)
+[![ORCID: 0009-0003-2889-7200](badges/orcid.svg)](https://orcid.org/0009-0003-2889-7200)
+[![mastodon: @cepunkt](badges/mastodon.svg)](https://mastodon.social/@cepunkt)
+[![dev.to: cepunkt](badges/devto.svg)](https://dev.to/cepunkt)
+[![reddit: u/uninchar](badges/reddit.svg)](https://www.reddit.com/user/uninchar/)
+[![discord: cepunkt](badges/discord.svg)](https://siglost.at#contact)
+
 ## Current Work
 
 - [mlpoking](https://github.com/cepunkt/mlpoking) — Systems mechanics of autoregressive models (`CC0-1.0`, `DOI: 10.5281/zenodo.24729502`)
